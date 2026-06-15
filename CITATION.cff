@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Reversibility Eliminates the Autocatalytic Threshold: the critical catalysis of a reversible autocatalytic set vanishes with polymer length (c_c -> 2 ln 2 / L -> 0)"
+authors:
+  - family-names: "Terada"
+    given-names: "Munehiro"
+    orcid: "https://orcid.org/0009-0008-0191-5831"
+    affiliation: "RoboKen Co., Ltd., Toshima-ku, Tokyo, Japan"
+date-released: "2026-06-15"
+version: "1.0.0"
+license: "MIT"
+type: software
+doi: "10.5281/zenodo.20702317"
+url: "https://doi.org/10.5281/zenodo.20702317"
+keywords:
+  - origin of life
+  - autocatalytic sets
+  - RAF
+  - reversibility
+  - prebiotic chemistry
+  - scaling law
+  - ITOL

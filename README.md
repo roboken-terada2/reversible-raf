@@ -1,5 +1,7 @@
 # Reversibility eliminates the autocatalytic threshold
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20702317.svg)](https://doi.org/10.5281/zenodo.20702317)
+
 Reproducibility code for the result:
 
 > **In reversible (ligation + cleavage) autocatalytic-set models, the critical
@@ -64,7 +66,10 @@ Requires Python 3.10+; results are deterministic (mean-field) or seeded (MC).
   ≈1% where they overlap (L = 7–9).
 
 ## Citation
-See `paper/` (and the Zenodo DOI) for the accompanying manuscript.
+Terada, M. (2026). *Reversibility Eliminates the Autocatalytic Threshold: the
+critical catalysis of a reversible autocatalytic set vanishes with polymer length
+(c_c → 2 ln 2 / L → 0).* Zenodo. https://doi.org/10.5281/zenodo.20702317
+(see `paper/` and `CITATION.cff`).
 
 ## License
 Code: MIT (`LICENSE`). See `NOTICE` regarding excluded proprietary tooling.
