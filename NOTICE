@@ -1,0 +1,18 @@
+NOTICE — proprietary tooling intentionally excluded
+===================================================
+
+The scientific result distributed here (the reversible autocatalytic-set
+threshold law c_c -> C/L -> 0) was identified, within a broader in-house
+automated scientific-discovery program, by standard symbolic curve-fitting over
+a library of candidate asymptotic forms, and was subsequently DERIVED
+analytically and VERIFIED by independent methods (Monte Carlo simulation;
+alphabet-size and threshold-definition robustness).
+
+The internal logic of that automated discovery program is proprietary and
+confidential, and is NOT included in this repository. It is also NOT required to
+reproduce any result presented here: every figure, number, and claim in the
+accompanying manuscript can be regenerated from the standard, self-contained code
+in `src/` (Python + numpy/scipy/scikit-learn/matplotlib) without reference to any
+proprietary component.
+
+Copyright (c) 2026 Munehiro Terada. Code released under the MIT License (see LICENSE).
