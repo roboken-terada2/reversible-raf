@@ -12,6 +12,11 @@ Reproducibility code for the result:
 > contrast, the irreversible (ligation-only) model has a finite threshold floor
 > (`γ_c = 1 − √3/2 ≈ 0.134`).
 
+**Partial reversibility (v1.1):** any nonzero reversible fraction ρ>0 eliminates the
+threshold with the *same* ρ-independent asymptote `c_c → 2 ln 2 / L`; ρ sets only the
+crossover length, and ρ=0 is a singular point (finite floor). So even modest reversibility,
+as in realistic prebiotic chemistry, suffices. See `figures/fig6_partial.png`.
+
 Mechanism: at threshold the availability front sits at the longest molecules,
 where cleavage parents (longer molecules) are unavailable, so support is
 ligation-only over ≈ L routes; the marginal condition `1 − exp(−γL) = θ` gives
@@ -39,6 +44,8 @@ any result here** (see `NOTICE`).
 | `raf_theta.py` | Coefficient `= −ln(1−θ)/θ`; `1/L→0` for all θ |
 | `raf_mc_confirm.py` | Monte-Carlo confirmation vs mean-field (≈1% at L=7–9) |
 | `raf_figs.py` | Generates the figures into `../figures/` |
+| `raf_partial.py` | Partial reversibility: c_c(L,ρ) over reversible-fraction ρ |
+| `raf_partial_analyze.py` | Confirms ρ-independent asymptote 2 ln 2; ρ=0 singular |
 
 (Code comments are in Japanese; this README documents each script in English.)
 
