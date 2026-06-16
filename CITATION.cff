@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Reversibility Eliminates the Autocatalytic Threshold: the critical catalysis of a reversible autocatalytic set vanishes with polymer length (c_c -> 2 ln 2 / L -> 0)"
+title: "Reversibility and the Autocatalytic Threshold: a Mean-Field 1/L Scaling Law and Its Limits (v2, corrected)"
 authors:
   - family-names: "Terada"
     given-names: "Munehiro"
     orcid: "https://orcid.org/0009-0008-0191-5831"
     affiliation: "RoboKen Co., Ltd., Toshima-ku, Tokyo, Japan"
-date-released: "2026-06-15"
-notes: "v1.1 adds partial-reversibility result (any rho>0 eliminates threshold; asymptote 2ln2/L is rho-independent)."
-version: "1.1.0"
+date-released: "2026-06-16"
+notes: "v2 (2026-06) corrects v1/v1.1: cites prior work (Mossel & Steel 2005; Hordijk & Steel 2011) which established the slow growth of required catalysis with length; the c_c -> 0 limit is mean-field-specific (validated only at L=7-9) and is in tension with the combinatorial scaling, which implies a small positive floor (~0.04). Robust claims: reversibility lowers the requirement vs irreversible, and the requirement falls with length."
+version: "2.0.0"
 license: "MIT"
 type: software
 doi: "10.5281/zenodo.20702317"
